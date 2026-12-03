@@ -178,6 +178,8 @@ Several other IETF lists covering AI topics may also be found at the [end of thi
 * [draft-wnd-opsawg-icon-ps](https://datatracker.ietf.org/doc/draft-wnd-opsawg-icon-ps/): Problem Statement for Observability, Intervention and Control (I&C) in Multi-Agent Autonomous Networks
 * [draft-mcw-opsawg-icon-requirements](https://datatracker.ietf.org/doc/draft-mcw-opsawg-icon-requirements/)): Architecture and Requirements for Observability, Control and Intervention of Network Management Agents
 * [draft-pei-opsawg-agentops-observability](https://datatracker.ietf.org/doc/draft-pei-opsawg-agentops-observability/): AgentOps Observability for Failure Detection and Attribution
+* [draft-schrock-kintzele-grid-curtailment](https://datatracker.ietf.org/doc/draft-schrock-kintzele-grid-curtailment/): GRACE: Evidence-Bound Grid Curtailment Admission, Observation, and Single-Use Settlement
+* [draft-c4tz-marc](https://datatracker.ietf.org/doc/draft-c4tz-marc/): MARC: A Control and Uncertainty Disclosure Profile for Generative Models and Agents
 * [draft-sato-soos-hem](https://datatracker.ietf.org/doc/draft-sato-soos-hem): The Human Escalation Mechanism (HEM) for Agentic AI Systems
 * [draft-sato-soos-pt](https://datatracker.ietf.org/doc/draft-sato-soos-pt): Progressive Trust (PT) for Agentic AI Governance Systems
 * [draft-sato-soos-mad](https://datatracker.ietf.org/doc/draft-sato-soos-mad/): Multi-Agent Delegation in Sovereign Object Systems
