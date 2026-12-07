@@ -25,7 +25,7 @@ Several other IETF lists covering AI topics may also be found at the [end of thi
   - [Discovery & Naming](#discovery--naming) (Discussion in DAWN)
   - [Transport](#transport) (Discussion in Agent2Agent)
   - [Security (including Authentication & Authorization)](#security-including-authentication--authorization)
-  - [AUDIT](#audit) (Discussion in AUDIT)
+  - [AUDIT](#agent-use-of-delegation-and-interaction-traceability) (Discussion in AUDIT)
   - [Observability Intervention and Control](#observability-intervention-and-control) (Discussion has been moved from AINETOPS to ICON)
   - [Inter-Agent Communication](#inter-agent-communication) (Discussion in Agent2Agent)
   - [Networking for AI / AIDC](#networking-for-ai--aidc)
