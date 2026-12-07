@@ -168,6 +168,21 @@ Several other IETF lists covering AI topics may also be found at the [end of thi
 * [draft-bondar-wca](https://datatracker.ietf.org/doc/draft-bondar-wca): Warrant Certificate Authorities (WCA): Auditable Data Provenance for AI-Agent Tool-Call Chains
 * [draft-ni-wimse-ai-agent-identity](https://datatracker.ietf.org/doc/draft-ni-wimse-ai-agent-identity): WIMSE Applicability for AI Agents
 
+### Agent Use of Delegation and Interaction Traceability (AUDIT)
+
+* [draft-kuehlewind-audit-architecture](https://datatracker.ietf.org/doc/draft-kuehlewind-audit-architecture/): An Architecture for Auditing Agent Delegation and Interactions
+* [draft-gruszka-audit-decision-receipts](https://datatracker.ietf.org/doc/draft-gruszka-audit-decision-receipts/):Decision Receipts for Approvals, Declined Actions and Executed Actions in Agent Audit Records
+* [draft-oga-audit-witness-answer](https://datatracker.ietf.org/doc/draft-oga-audit-witness-answer/):Witness Answers: Signed Recomputation of a Published Record, Filed Beside It
+* [draft-gilda-audit-restoration-evidence](https://datatracker.ietf.org/doc/draft-gilda-audit-restoration-evidence/):Restoration Evidence Records for AI Agent Incident Response
+* [draft-gilda-audit-agent-audit-record](https://datatracker.ietf.org/doc/draft-gilda-audit-agent-audit-record/):An Audit Record Format for AI Agent Authorization Decisions
+* [draft-cosme-audit-agent-traceability](https://datatracker.ietf.org/doc/draft-cosme-audit-agent-traceability/):Delegation and Interaction Traceability for AI Agents: An Attestation and Registry Evidence Model
+* [draft-liu-audit-enforcement-points](https://datatracker.ietf.org/doc/draft-liu-audit-enforcement-points/):Enforcement Points for Agents
+* [draft-baek-audit-absence-claims](https://datatracker.ietf.org/doc/draft-baek-audit-absence-claims/):Interval Absence Claims in Agent Auditing: Problem Statement, Requirements, and Test Scenarios
+* [draft-rampertab-audit-agent-authority-history](https://datatracker.ietf.org/doc/draft-rampertab-audit-agent-authority-history/):Replayable Authority Histories for Auditing Automated Agents
+* [draft-zhang-audit-record-limits](https://datatracker.ietf.org/doc/draft-zhang-audit-record-limits/):What an Agent Audit Record Can and Cannot Establish
+* [draft-sergeev-audit-task-requirements](https://datatracker.ietf.org/doc/draft-sergeev-audit-task-requirements/):Task-Relative Evidence Requirements for Agent Auditing
+* [draft-bradleyb-audit-decision-records](https://datatracker.ietf.org/doc/draft-bradleyb-audit-decision-records/):Signed Decision Records for Agent Authorization: Disclosures, Entry Emission, and Ordering Evidence
+
 ### Observability, Intervention, and Control (ICON)
 
 * [draft-wnd-opsawg-icon-ps](https://datatracker.ietf.org/doc/draft-wnd-opsawg-icon-ps/): Problem Statement for Observability, Intervention and Control (I&C) in Multi-Agent Autonomous Networks
